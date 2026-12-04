@@ -5,7 +5,8 @@
       "deviceId": "CD-4668-4BA1",
       "active": true,
       "expiresAt": "",
-      "plan": "PRO"
+      "plan": "PRO",
+      "dev": true
     }
   ]
 }
